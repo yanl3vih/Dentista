@@ -1,0 +1,986 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Dra. Priscila Barroso – Odontologia Estética e Reabilitação Oral na Penha, Rio de Janeiro. Implantes, Lentes de Contato, Botox e muito mais.">
+<meta name="keywords" content="dentista penha rj, implante dentário penha, lentes de contato dental rj, botox odontológico penha, clínica odontológica penha rj">
+<title>Dra. Priscila Barroso | Odontologia Estética – Penha, RJ</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,300;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --navy:#0B1F3A;
+  --navy2:#122952;
+  --blue:#1A4B8C;
+  --blue-light:#2E6FC4;
+  --sky:#C8DEFF;
+  --gold:#B8963E;
+  --gold-light:#D4AF6A;
+  --gold-pale:#F5EDD8;
+  --white:#FFFFFF;
+  --off-white:#F8F9FC;
+  --gray:#6B7280;
+  --gray-light:#E8ECF2;
+  --font-display:'Cormorant Garamond',serif;
+  --font-sans:'DM Sans',sans-serif;
+}
+html{scroll-behavior:smooth}
+body{background:var(--white);color:var(--navy);font-family:var(--font-sans);font-weight:300;line-height:1.6;overflow-x:hidden}
+
+/* ─── TYPOGRAPHY ─── */
+h1,h2,h3,h4{font-family:var(--font-display);line-height:1.1}
+.label{font-family:var(--font-sans);font-weight:500;letter-spacing:.18em;font-size:.72rem;text-transform:uppercase;color:var(--gold)}
+
+/* ─── NAV ─── */
+nav{position:fixed;top:0;left:0;right:0;z-index:100;padding:1.2rem 3rem;display:flex;align-items:center;justify-content:space-between;transition:all .4s ease;background:transparent}
+nav.scrolled{background:rgba(255,255,255,.97);backdrop-filter:blur(20px);padding:.9rem 3rem;box-shadow:0 1px 0 rgba(11,31,58,.08)}
+.nav-logo{font-family:var(--font-display);font-weight:600;font-size:1.25rem;color:var(--white);text-decoration:none;transition:color .3s;letter-spacing:.02em}
+nav.scrolled .nav-logo{color:var(--navy)}
+.nav-links{display:flex;gap:2.2rem;list-style:none}
+.nav-links a{color:rgba(255,255,255,.85);text-decoration:none;font-size:.82rem;font-weight:400;letter-spacing:.06em;transition:color .3s}
+nav.scrolled .nav-links a{color:var(--gray)}
+.nav-links a:hover{color:var(--gold)}
+nav.scrolled .nav-links a:hover{color:var(--blue)}
+.nav-cta{background:var(--gold);color:var(--white);padding:.55rem 1.6rem;font-size:.8rem;font-weight:500;letter-spacing:.08em;text-decoration:none;border-radius:2px;transition:all .3s}
+.nav-cta:hover{background:var(--gold-light)}
+.hamburger{display:none;flex-direction:column;gap:5px;cursor:pointer;border:none;background:none;padding:4px}
+.hamburger span{width:22px;height:1.5px;background:var(--white);transition:all .3s}
+nav.scrolled .hamburger span{background:var(--navy)}
+
+/* ─── HERO ─── */
+#hero{height:100vh;min-height:700px;position:relative;display:flex;align-items:center;overflow:hidden;background:var(--navy)}
+.hero-bg{position:absolute;inset:0;background:linear-gradient(135deg,rgba(7,22,40,.92) 0%,rgba(11,34,64,.85) 45%,rgba(13,45,85,.88) 100%)}
+.hero-bg-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-1;opacity:.35}
+.hero-pattern{position:absolute;inset:0;opacity:.035;background-image:radial-gradient(circle,rgba(200,222,255,.6) 1px,transparent 1px);background-size:32px 32px}
+.hero-accent{position:absolute;right:0;top:0;bottom:0;width:48%;background:linear-gradient(135deg,rgba(26,75,140,.5) 0%,rgba(46,111,196,.35) 100%);clip-path:polygon(12% 0,100% 0,100% 100%,0 100%)}
+.hero-glow{position:absolute;right:20%;top:30%;width:500px;height:500px;background:radial-gradient(ellipse,rgba(184,150,62,.12) 0%,transparent 65%);pointer-events:none}
+.hero-img{position:absolute;right:0;top:0;bottom:0;width:50%;object-fit:cover;opacity:.22;mix-blend-mode:luminosity}
+.hero-content{position:relative;z-index:2;max-width:1200px;margin:0 auto;padding:0 3rem;padding-top:5rem;width:100%}
+.hero-eyebrow{display:flex;align-items:center;gap:1rem;margin-bottom:2rem}
+.hero-eyebrow::before{content:'';width:2rem;height:1px;background:var(--gold)}
+.hero-title{font-size:clamp(2.8rem,6vw,5rem);color:var(--white);margin-bottom:1.4rem;max-width:620px;font-weight:300;letter-spacing:-.01em}
+.hero-title strong{font-weight:600;font-style:italic;color:var(--sky)}
+.hero-sub{font-size:1rem;color:rgba(200,222,255,.65);max-width:480px;margin-bottom:2.8rem;line-height:1.75}
+.hero-btns{display:flex;gap:1rem;flex-wrap:wrap;margin-bottom:3.5rem}
+.btn-primary{display:inline-flex;align-items:center;gap:.6rem;background:var(--gold);color:var(--white);padding:.9rem 2.2rem;font-family:var(--font-sans);font-weight:500;font-size:.85rem;letter-spacing:.08em;text-decoration:none;border-radius:2px;transition:all .3s}
+.btn-primary:hover{background:var(--gold-light);transform:translateY(-2px)}
+.btn-outline{display:inline-flex;align-items:center;gap:.6rem;border:1px solid rgba(200,222,255,.3);color:var(--white);padding:.9rem 2.2rem;font-family:var(--font-sans);font-weight:400;font-size:.85rem;letter-spacing:.08em;text-decoration:none;border-radius:2px;transition:all .3s}
+.btn-outline:hover{border-color:rgba(200,222,255,.7);background:rgba(200,222,255,.08);transform:translateY(-2px)}
+.hero-badges{display:flex;gap:2rem}
+.badge{display:flex;align-items:center;gap:.6rem}
+.badge-icon{font-size:1.1rem}
+.badge-text{font-size:.8rem;color:rgba(200,222,255,.6);line-height:1.3}
+.badge-text strong{display:block;color:var(--white);font-size:.95rem;font-family:var(--font-display);font-weight:600}
+
+/* ─── SECTIONS ─── */
+section{padding:7rem 0}
+.container{max-width:1200px;margin:0 auto;padding:0 3rem}
+.section-header{margin-bottom:4rem}
+.section-title{font-size:clamp(2.2rem,4vw,3rem);margin-top:.5rem;font-weight:300}
+.section-title em{font-style:italic;color:var(--blue)}
+.gold-line{width:2.5rem;height:1.5px;background:var(--gold);margin:1rem 0}
+
+/* ─── ABOUT ─── */
+#sobre{background:var(--off-white)}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:6rem;align-items:center}
+.about-visual{position:relative}
+.about-img-wrap{position:relative;border-radius:2px;overflow:hidden}
+.about-img-wrap img{width:100%;height:520px;object-fit:cover;display:block;filter:saturate(.9)}
+.about-img-overlay{position:absolute;inset:0;background:linear-gradient(to top,rgba(11,31,58,.35) 0%,transparent 60%)}
+.about-badge{position:absolute;bottom:-1.5rem;right:-1.5rem;background:var(--navy);color:var(--white);padding:1.5rem 2rem;border-radius:2px;text-align:center;min-width:140px}
+.about-badge-num{font-family:var(--font-display);font-size:2.8rem;font-weight:600;color:var(--gold-light);line-height:1}
+.about-badge-txt{font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;color:rgba(200,222,255,.6);margin-top:.3rem}
+.about-text{font-size:1rem;color:var(--gray);line-height:1.85;margin-bottom:1.4rem}
+.about-features{margin-top:2rem;display:flex;flex-direction:column;gap:.8rem}
+.about-feat{display:flex;align-items:center;gap:.8rem;font-size:.9rem;color:var(--navy)}
+.about-feat-dot{width:20px;height:20px;border-radius:50%;background:var(--gold-pale);border:1.5px solid var(--gold);display:flex;align-items:center;justify-content:center;flex-shrink:0;font-size:.6rem;color:var(--gold)}
+
+/* ─── SERVICES ─── */
+#servicos{background:var(--white)}
+.services-intro{text-align:center;max-width:520px;margin:0 auto 5rem}
+.services-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5px;background:var(--gray-light)}
+.service-card{background:var(--white);padding:3rem 2.5rem;position:relative;overflow:hidden;transition:all .35s;cursor:default;border-bottom:2px solid transparent}
+.service-card:hover{background:var(--off-white);border-bottom-color:var(--gold)}
+.service-icon-wrap{width:52px;height:52px;border-radius:50%;background:var(--off-white);border:1.5px solid var(--gray-light);display:flex;align-items:center;justify-content:center;margin-bottom:1.8rem;transition:all .35s;font-size:1.3rem}
+.service-card:hover .service-icon-wrap{background:var(--gold-pale);border-color:var(--gold)}
+.service-title{font-family:var(--font-display);font-size:1.35rem;font-weight:600;margin-bottom:.8rem;color:var(--navy)}
+.service-desc{font-size:.88rem;color:var(--gray);line-height:1.7}
+.service-num{position:absolute;top:2rem;right:2.5rem;font-size:.68rem;letter-spacing:.15em;color:var(--gray-light);font-weight:500}
+
+/* ─── DIFFERENTIALS ─── */
+#diferenciais{background:var(--navy);position:relative;overflow:hidden}
+.diff-bg-pattern{position:absolute;inset:0;opacity:.04;background-image:radial-gradient(circle,rgba(200,222,255,.8) 1px,transparent 1px);background-size:40px 40px}
+.diff-glow{position:absolute;top:-20%;left:50%;transform:translateX(-50%);width:800px;height:400px;background:radial-gradient(ellipse,rgba(26,75,140,.4) 0%,transparent 65%)}
+.diff-header{color:var(--white)}
+.diff-header .section-title{color:var(--white)}
+.diff-header .label{color:var(--gold-light)}
+.diff-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem}
+.diff-item{padding:2rem;border:1px solid rgba(200,222,255,.08);border-radius:2px;transition:border-color .3s;background:rgba(255,255,255,.02)}
+.diff-item:hover{border-color:rgba(184,150,62,.3)}
+.diff-icon{font-size:1.5rem;margin-bottom:1rem}
+.diff-title{font-family:var(--font-sans);font-size:.9rem;font-weight:500;color:var(--white);margin-bottom:.3rem;letter-spacing:.02em}
+.diff-sub{font-size:.8rem;color:rgba(200,222,255,.45);line-height:1.5}
+
+/* ─── GALLERY / BEFORE AFTER ─── */
+#galeria{background:var(--off-white)}
+.gallery-note{font-size:.82rem;color:var(--gray);margin-top:1.2rem;font-style:italic}
+.gallery-slider{position:relative;overflow:hidden;border-radius:2px}
+.gallery-track{display:flex;transition:transform .5s cubic-bezier(.25,.46,.45,.94)}
+.gallery-slide{min-width:33.333%;padding:0 .75rem}
+.gallery-card{background:var(--white);border-radius:2px;overflow:hidden;box-shadow:0 2px 20px rgba(11,31,58,.06)}
+.gallery-imgs{display:grid;grid-template-columns:1fr 1fr;gap:2px}
+.gallery-img{height:200px;object-fit:cover;width:100%;display:block}
+.gallery-img-placeholder{height:200px;display:flex;align-items:center;justify-content:center;font-size:2rem;flex-direction:column;gap:.5rem}
+.gallery-info{padding:1.2rem 1.5rem}
+.gallery-badge{display:flex;gap:.5rem}
+.gallery-tag{display:inline-block;padding:.2rem .8rem;border-radius:99px;font-size:.68rem;letter-spacing:.1em;font-weight:500;text-transform:uppercase}
+.tag-before{background:rgba(107,114,128,.1);color:var(--gray)}
+.tag-after{background:rgba(26,75,140,.1);color:var(--blue)}
+.gallery-label{font-family:var(--font-display);font-size:1.1rem;margin-top:.5rem;color:var(--navy);font-weight:600}
+.slider-controls{display:flex;justify-content:center;align-items:center;gap:1rem;margin-top:2.5rem}
+.slider-btn{width:44px;height:44px;border-radius:50%;border:1.5px solid var(--gray-light);background:var(--white);cursor:pointer;display:flex;align-items:center;justify-content:center;transition:all .3s;color:var(--navy);font-size:1rem}
+.slider-btn:hover{border-color:var(--gold);color:var(--gold)}
+.slider-dots{display:flex;gap:.5rem}
+.slider-dot{width:6px;height:6px;border-radius:50%;background:var(--gray-light);cursor:pointer;transition:all .3s}
+.slider-dot.active{background:var(--gold);width:20px;border-radius:3px}
+
+/* ─── TESTIMONIALS ─── */
+#depoimentos{background:var(--white)}
+.rating-highlight{display:flex;align-items:center;gap:2rem;margin-bottom:4rem;padding:2rem 2.5rem;background:var(--off-white);border-left:3px solid var(--gold);border-radius:0 2px 2px 0}
+.rating-stars{font-size:1.4rem;color:var(--gold);letter-spacing:.1em}
+.rating-info{border-left:1px solid var(--gray-light);padding-left:2rem}
+.rating-num{font-family:var(--font-display);font-size:3rem;font-weight:600;color:var(--navy);line-height:1}
+.rating-count{font-size:.8rem;color:var(--gray);margin-top:.2rem;letter-spacing:.04em}
+.testimonials-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem}
+.testimonial{padding:2.2rem;border:1px solid var(--gray-light);border-radius:2px;position:relative;transition:border-color .3s,box-shadow .3s}
+.testimonial:hover{border-color:rgba(26,75,140,.2);box-shadow:0 4px 24px rgba(11,31,58,.06)}
+.test-quote{font-family:var(--font-display);font-size:4rem;color:var(--gold-pale);line-height:1;position:absolute;top:.5rem;left:1.5rem;pointer-events:none}
+.test-text{font-size:.95rem;color:var(--gray);line-height:1.75;margin-bottom:1.5rem;position:relative;z-index:1;padding-top:1rem}
+.test-author{display:flex;align-items:center;gap:.8rem}
+.test-avatar{width:38px;height:38px;border-radius:50%;background:var(--gold-pale);border:1.5px solid var(--gold-light);display:flex;align-items:center;justify-content:center;font-family:var(--font-display);font-size:.85rem;font-weight:600;color:var(--gold);flex-shrink:0}
+.test-name{font-weight:500;font-size:.88rem;color:var(--navy)}
+.test-stars{color:var(--gold);font-size:.65rem;margin-top:.15rem}
+
+/* ─── HOW IT WORKS ─── */
+#como-funciona{background:var(--navy);position:relative;overflow:hidden}
+.steps-bg{position:absolute;inset:0;opacity:.03;background-image:repeating-linear-gradient(0deg,transparent,transparent 60px,rgba(200,222,255,.4) 60px,rgba(200,222,255,.4) 61px)}
+.steps-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:2rem;position:relative;z-index:1}
+.steps-grid::before{content:'';position:absolute;top:2rem;left:10%;right:10%;height:1px;background:linear-gradient(to right,transparent,rgba(200,222,255,.15),transparent);z-index:0}
+.step{text-align:center;padding:2rem 1.5rem}
+.step-num{width:52px;height:52px;border-radius:50%;background:rgba(200,222,255,.06);border:1px solid rgba(184,150,62,.35);display:flex;align-items:center;justify-content:center;margin:0 auto 1.5rem;font-family:var(--font-display);font-size:1.4rem;font-weight:600;color:var(--gold-light);position:relative;z-index:1}
+.step-title{font-family:var(--font-display);font-size:1.2rem;font-weight:600;color:var(--white);margin-bottom:.6rem}
+.step-desc{font-size:.85rem;color:rgba(200,222,255,.5);line-height:1.6}
+.steps-header .section-title{color:var(--white)}
+.steps-header .label{color:var(--gold-light)}
+.steps-header .gold-line{background:rgba(184,150,62,.5)}
+
+/* ─── BOOKING ─── */
+#agendamento{background:var(--off-white)}
+.booking-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:5rem;align-items:start}
+.booking-form-wrap{background:var(--white);border-radius:2px;padding:3rem;box-shadow:0 4px 40px rgba(11,31,58,.06);border-top:3px solid var(--gold)}
+.form-group{margin-bottom:1.2rem}
+label{display:block;font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--blue);margin-bottom:.45rem;font-weight:500}
+input,select,textarea{width:100%;background:var(--off-white);border:1px solid var(--gray-light);color:var(--navy);padding:.8rem 1rem;font-family:var(--font-sans);font-size:.9rem;outline:none;transition:border-color .3s;border-radius:2px;-webkit-appearance:none;appearance:none}
+input:focus,select:focus,textarea:focus{border-color:var(--blue-light);background:var(--white)}
+input::placeholder,textarea::placeholder{color:rgba(107,114,128,.5)}
+select option{background:var(--white)}
+textarea{resize:vertical;min-height:90px}
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+.btn-book{width:100%;background:var(--navy);color:var(--white);border:none;padding:1rem;font-family:var(--font-sans);font-weight:500;font-size:.88rem;letter-spacing:.1em;text-transform:uppercase;cursor:pointer;transition:all .3s;border-radius:2px;margin-top:.5rem}
+.btn-book:hover{background:var(--blue)}
+.booking-info h3{font-family:var(--font-display);font-size:1.8rem;font-weight:400;margin-bottom:2rem;color:var(--navy)}
+.hours-list{list-style:none;margin-bottom:2.5rem}
+.hours-list li{display:flex;justify-content:space-between;align-items:center;padding:.75rem 0;border-bottom:1px solid var(--gray-light);font-size:.88rem}
+.hours-list li span:first-child{color:var(--gray)}
+.hours-list li span:last-child{font-weight:500;color:var(--navy)}
+.hours-list li.closed span:last-child{color:var(--gray);font-weight:300}
+.contact-card{background:var(--white);border:1px solid var(--gray-light);border-radius:2px;padding:1.4rem;display:flex;align-items:center;gap:1rem;margin-bottom:.8rem;transition:border-color .3s}
+.contact-card:hover{border-color:rgba(26,75,140,.2)}
+.contact-icon{width:40px;height:40px;border-radius:50%;background:var(--gold-pale);display:flex;align-items:center;justify-content:center;font-size:1rem;flex-shrink:0}
+.contact-label{font-size:.68rem;letter-spacing:.12em;text-transform:uppercase;color:var(--gray);margin-bottom:.2rem}
+.contact-val{font-weight:500;font-size:.95rem;color:var(--navy)}
+
+/* ─── MAP ─── */
+#localizacao{background:var(--white)}
+.location-grid{display:grid;grid-template-columns:1fr 1fr;gap:4rem;align-items:center}
+.map-frame{width:100%;height:420px;border:0;border-radius:2px;filter:saturate(.8) contrast(1.05)}
+.address-item{display:flex;gap:1rem;margin-bottom:1.5rem}
+.address-icon{font-size:1.1rem;color:var(--gold);flex-shrink:0;margin-top:.1rem}
+.address-text strong{display:block;font-size:.78rem;letter-spacing:.1em;text-transform:uppercase;color:var(--navy);margin-bottom:.2rem;font-weight:500}
+.address-text span{font-size:.9rem;color:var(--gray);line-height:1.6}
+
+/* ─── FAQ ─── */
+#faq{background:var(--off-white)}
+.faq-grid{display:grid;grid-template-columns:1fr 1fr;gap:1rem;max-width:900px;margin:0 auto}
+.faq-item{background:var(--white);border:1px solid var(--gray-light);border-radius:2px;overflow:hidden;transition:border-color .3s}
+.faq-item.open{border-color:rgba(26,75,140,.2)}
+.faq-q{display:flex;justify-content:space-between;align-items:center;padding:1.3rem 1.5rem;cursor:pointer;gap:1rem}
+.faq-q span{font-family:var(--font-display);font-size:1rem;font-weight:600;color:var(--navy);line-height:1.3}
+.faq-icon{width:24px;height:24px;border-radius:50%;border:1.5px solid var(--gray-light);display:flex;align-items:center;justify-content:center;flex-shrink:0;font-size:.75rem;color:var(--gray);transition:all .3s}
+.faq-item.open .faq-icon{background:var(--navy);border-color:var(--navy);color:var(--white);transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease}
+.faq-a-inner{padding:0 1.5rem 1.3rem;font-size:.88rem;color:var(--gray);line-height:1.7;border-top:1px solid var(--gray-light);padding-top:1rem}
+
+/* ─── FOOTER ─── */
+footer{background:var(--navy);padding:3.5rem 0 1.5rem}
+.footer-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr;gap:3rem;margin-bottom:3rem}
+.footer-brand{font-family:var(--font-display);font-size:1.3rem;font-weight:600;color:var(--white);margin-bottom:.8rem;letter-spacing:.02em}
+.footer-tagline{font-size:.82rem;color:rgba(200,222,255,.45);line-height:1.7;max-width:260px}
+.footer-title{font-size:.68rem;letter-spacing:.2em;text-transform:uppercase;color:var(--gold-light);margin-bottom:1.2rem;font-weight:500}
+.footer-links{list-style:none}
+.footer-links li{margin-bottom:.55rem}
+.footer-links a{font-size:.85rem;color:rgba(200,222,255,.45);text-decoration:none;transition:color .3s}
+.footer-links a:hover{color:var(--white)}
+.footer-bottom{border-top:1px solid rgba(200,222,255,.06);padding-top:1.5rem;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:1rem}
+.footer-copy{font-size:.78rem;color:rgba(200,222,255,.3)}
+.footer-sub{font-size:.72rem;letter-spacing:.12em;color:rgba(184,150,62,.35);text-transform:uppercase;font-family:var(--font-sans)}
+.social-links{display:flex;gap:.6rem;margin-top:1.2rem}
+.social-link{width:36px;height:36px;border:1px solid rgba(200,222,255,.12);border-radius:2px;display:flex;align-items:center;justify-content:center;color:rgba(200,222,255,.4);text-decoration:none;font-size:.9rem;transition:all .3s}
+.social-link:hover{border-color:var(--gold);color:var(--gold)}
+
+/* ─── WA FLOAT ─── */
+.wa-float{position:fixed;bottom:2rem;right:2rem;z-index:200;background:#25D366;width:58px;height:58px;border-radius:50%;display:flex;align-items:center;justify-content:center;box-shadow:0 4px 20px rgba(37,211,102,.4);text-decoration:none;transition:transform .3s}
+.wa-float:hover{transform:scale(1.08)}
+.wa-pulse{position:absolute;inset:-8px;border-radius:50%;border:2px solid rgba(37,211,102,.3);animation:pulse 2.2s ease-in-out infinite}
+@keyframes pulse{0%,100%{transform:scale(1);opacity:.5}50%{transform:scale(1.1);opacity:0}}
+
+/* ─── ANIMATIONS ─── */
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .7s ease,transform .7s ease}
+.reveal.visible{opacity:1;transform:translateY(0)}
+.reveal-left{opacity:0;transform:translateX(-28px);transition:opacity .7s ease,transform .7s ease}
+.reveal-left.visible{opacity:1;transform:translateX(0)}
+.reveal-right{opacity:0;transform:translateX(28px);transition:opacity .7s ease,transform .7s ease}
+.reveal-right.visible{opacity:1;transform:translateX(0)}
+.delay-1{transition-delay:.1s}.delay-2{transition-delay:.2s}.delay-3{transition-delay:.3s}.delay-4{transition-delay:.4s}
+
+/* ─── MOBILE MENU ─── */
+.mobile-menu{display:none;position:fixed;inset:0;background:rgba(11,31,58,.98);z-index:99;flex-direction:column;align-items:center;justify-content:center;gap:2rem}
+.mobile-menu.open{display:flex}
+.mobile-menu a{font-family:var(--font-display);font-size:1.6rem;font-weight:400;letter-spacing:.04em;color:var(--white);text-decoration:none;transition:color .3s}
+.mobile-menu a:hover{color:var(--gold-light)}
+.mobile-close{position:absolute;top:1.5rem;right:2rem;background:none;border:none;color:rgba(200,222,255,.5);font-size:1.4rem;cursor:pointer}
+
+/* ─── RESPONSIVE ─── */
+@media(max-width:960px){
+  .nav-links,.nav-cta{display:none}
+  .hamburger{display:flex}
+  nav{padding:1rem 1.5rem}
+  nav.scrolled{padding:.8rem 1.5rem}
+  .about-grid,.booking-grid,.location-grid,.footer-grid{grid-template-columns:1fr;gap:3rem}
+  .services-grid{grid-template-columns:1fr 1fr}
+  .diff-grid{grid-template-columns:1fr 1fr}
+  .testimonials-grid{grid-template-columns:1fr}
+  .steps-grid{grid-template-columns:1fr 1fr}
+  .faq-grid{grid-template-columns:1fr}
+  .about-badge{right:0}
+  .gallery-slide{min-width:50%}
+}
+@media(max-width:600px){
+  .container{padding:0 1.25rem}
+  section{padding:4.5rem 0}
+  .hero-content{padding:0 1.25rem;padding-top:5rem}
+  .services-grid,.diff-grid,.steps-grid{grid-template-columns:1fr}
+  .gallery-slide{min-width:100%}
+  .form-row{grid-template-columns:1fr}
+  .footer-bottom{flex-direction:column;text-align:center}
+  .rating-highlight{flex-direction:column;align-items:flex-start;gap:1rem}
+  .rating-info{border-left:none;padding-left:0;border-top:1px solid var(--gray-light);padding-top:1rem;width:100%}
+  .hero-badges{flex-direction:column;gap:1rem}
+  .booking-form-wrap{padding:2rem 1.5rem}
+}
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav id="navbar">
+  <a href="#" class="nav-logo">Dra. Priscila Barroso</a>
+  <ul class="nav-links">
+    <li><a href="#sobre">Sobre</a></li>
+    <li><a href="#servicos">Serviços</a></li>
+    <li><a href="#galeria">Galeria</a></li>
+    <li><a href="#depoimentos">Avaliações</a></li>
+    <li><a href="#localizacao">Localização</a></li>
+    <li><a href="#faq">FAQ</a></li>
+  </ul>
+  <a href="#agendamento" class="nav-cta">Agendar Consulta</a>
+  <button class="hamburger" onclick="toggleMenu()" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- MOBILE MENU -->
+<div class="mobile-menu" id="mobileMenu">
+  <button class="mobile-close" onclick="toggleMenu()">✕</button>
+  <a href="#sobre" onclick="toggleMenu()">Sobre</a>
+  <a href="#servicos" onclick="toggleMenu()">Serviços</a>
+  <a href="#galeria" onclick="toggleMenu()">Galeria</a>
+  <a href="#depoimentos" onclick="toggleMenu()">Avaliações</a>
+  <a href="#localizacao" onclick="toggleMenu()">Localização</a>
+  <a href="#faq" onclick="toggleMenu()">FAQ</a>
+  <a href="#agendamento" onclick="toggleMenu()" style="color:var(--gold-light)">Agendar Consulta</a>
+</div>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-bg"></div>
+  <img class="hero-bg-img" src="https://images.pexels.com/photos/3881449/pexels-photo-3881449.jpeg?auto=compress&cs=tinysrgb&w=1400" alt="">
+  <div class="hero-pattern"></div>
+  <div class="hero-accent"></div>
+  <div class="hero-glow"></div>
+  <div class="hero-content">
+    <div class="hero-eyebrow">
+      <span class="label" style="color:var(--gold-light)">Odontologia Estética · Penha, Rio de Janeiro</span>
+    </div>
+    <h1 class="hero-title">Seu sorriso merece o <strong>melhor cuidado</strong></h1>
+    <p class="hero-sub">Atendimento odontológico humanizado com foco em saúde, estética e autoestima. Tecnologia moderna e cuidado personalizado.</p>
+    <div class="hero-btns">
+      <a href="#agendamento" class="btn-primary">📅 Agendar Consulta</a>
+      <a href="https://wa.me/5521980529907" target="_blank" class="btn-outline">💬 Falar no WhatsApp</a>
+    </div>
+    <div class="hero-badges">
+      <div class="badge">
+        <span class="badge-icon">⭐</span>
+        <div class="badge-text"><strong>5.0 no Google</strong>51 avaliações positivas</div>
+      </div>
+      <div class="badge">
+        <span class="badge-icon">🦷</span>
+        <div class="badge-text"><strong>Odontologia Estética</strong>e Reabilitação Oral</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SOBRE -->
+<section id="sobre">
+  <div class="container">
+    <div class="about-grid">
+      <div class="about-visual reveal-left">
+        <div class="about-img-wrap">
+          <img src="https://images.pexels.com/photos/3845806/pexels-photo-3845806.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Dra. Priscila Barroso – Odontologista">
+          <div class="about-img-overlay"></div>
+        </div>
+        <div class="about-badge">
+          <div class="about-badge-num">10+</div>
+          <div class="about-badge-txt">anos de experiência</div>
+        </div>
+      </div>
+      <div class="reveal-right" style="padding-top:2rem">
+        <div class="section-header">
+          <span class="label">Quem somos</span>
+          <h2 class="section-title">Cuidando do seu sorriso com <em>excelência</em></h2>
+          <div class="gold-line"></div>
+        </div>
+        <p class="about-text">A Dra. Priscila Barroso oferece atendimento odontológico completo, unindo conhecimento técnico, tecnologia moderna e atenção personalizada.</p>
+        <p class="about-text">Cada tratamento é planejado individualmente para garantir conforto, segurança e resultados que promovam saúde, confiança e qualidade de vida.</p>
+        <p class="about-text">Nosso compromisso é proporcionar uma experiência tranquila, acolhedora e eficiente desde a primeira consulta.</p>
+        <div class="about-features">
+          <div class="about-feat"><div class="about-feat-dot">✓</div><span>Especialista em Odontologia Estética</span></div>
+          <div class="about-feat"><div class="about-feat-dot">✓</div><span>Tecnologia avançada e equipamentos modernos</span></div>
+          <div class="about-feat"><div class="about-feat-dot">✓</div><span>Atendimento humanizado e personalizado</span></div>
+          <div class="about-feat"><div class="about-feat-dot">✓</div><span>Nota 5.0 com 51 avaliações positivas</span></div>
+        </div>
+        <a href="#agendamento" class="btn-primary" style="margin-top:2.5rem;display:inline-flex">Agendar Avaliação</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVIÇOS -->
+<section id="servicos">
+  <div class="container">
+    <div class="services-intro reveal">
+      <span class="label">O que oferecemos</span>
+      <h2 class="section-title" style="text-align:center">Serviços <em>Especializados</em></h2>
+      <div class="gold-line" style="margin:1rem auto"></div>
+    </div>
+  </div>
+  <div class="services-grid">
+    <div class="service-card reveal delay-1">
+      <span class="service-num">01</span>
+      <div class="service-icon-wrap">🦷</div>
+      <h3 class="service-title">Implantes Dentários</h3>
+      <p class="service-desc">Reposição de dentes perdidos com segurança, estética e funcionalidade. Solução definitiva com materiais de alta qualidade.</p>
+    </div>
+    <div class="service-card reveal delay-2">
+      <span class="service-num">02</span>
+      <div class="service-icon-wrap">✨</div>
+      <h3 class="service-title">Lentes de Contato Dental</h3>
+      <p class="service-desc">Transformação estética do sorriso com naturalidade e perfeição. Resultado imediato e duradouro.</p>
+    </div>
+    <div class="service-card reveal delay-3">
+      <span class="service-num">03</span>
+      <div class="service-icon-wrap">💉</div>
+      <h3 class="service-title">Botox Odontológico</h3>
+      <p class="service-desc">Procedimentos estéticos e funcionais para harmonização facial. Indicado para fins terapêuticos e estéticos.</p>
+    </div>
+    <div class="service-card reveal delay-1">
+      <span class="service-num">04</span>
+      <div class="service-icon-wrap">🔬</div>
+      <h3 class="service-title">Restaurações Dentárias</h3>
+      <p class="service-desc">Recuperação da estrutura dental com materiais modernos e duráveis. Estética e resistência em cada detalhe.</p>
+    </div>
+    <div class="service-card reveal delay-2">
+      <span class="service-num">05</span>
+      <div class="service-icon-wrap">📋</div>
+      <h3 class="service-title">Avaliação Odontológica</h3>
+      <p class="service-desc">Diagnóstico completo e planejamento personalizado. Primeira consulta dedicada ao entendimento das suas necessidades.</p>
+    </div>
+    <div class="service-card reveal delay-3" style="background:var(--navy);cursor:pointer" onclick="document.getElementById('agendamento').scrollIntoView({behavior:'smooth'})">
+      <span class="service-num" style="color:rgba(200,222,255,.2)">→</span>
+      <div class="service-icon-wrap" style="background:rgba(200,222,255,.06);border-color:rgba(184,150,62,.3)">📅</div>
+      <h3 class="service-title" style="color:var(--white)">Agende sua Consulta</h3>
+      <p class="service-desc" style="color:rgba(200,222,255,.5)">Escolha o melhor dia e horário para o seu atendimento. Clique para agendar agora.</p>
+    </div>
+  </div>
+</section>
+
+<!-- DIFERENCIAIS -->
+<section id="diferenciais">
+  <div class="diff-bg-pattern"></div>
+  <div class="diff-glow"></div>
+  <div class="container" style="position:relative;z-index:1">
+    <div class="diff-header section-header reveal" style="text-align:center;max-width:500px;margin:0 auto 4rem">
+      <span class="label">Por que nos escolher</span>
+      <h2 class="section-title">Nossos <em style="color:var(--sky)">Diferenciais</em></h2>
+      <div class="gold-line" style="margin:1rem auto;background:rgba(184,150,62,.4)"></div>
+    </div>
+    <div class="diff-grid">
+      <div class="diff-item reveal delay-1">
+        <div class="diff-icon">🤝</div>
+        <div class="diff-title">Atendimento Humanizado</div>
+        <div class="diff-sub">Cada paciente recebe atenção exclusiva e cuidado individualizado</div>
+      </div>
+      <div class="diff-item reveal delay-2">
+        <div class="diff-icon">🏥</div>
+        <div class="diff-title">Consultório Moderno</div>
+        <div class="diff-sub">Ambiente equipado com tecnologia avançada e confortável</div>
+      </div>
+      <div class="diff-item reveal delay-3">
+        <div class="diff-icon">🌿</div>
+        <div class="diff-title">Ambiente Calmo</div>
+        <div class="diff-sub">Espaço acolhedor pensado para o conforto e tranquilidade</div>
+      </div>
+      <div class="diff-item reveal delay-1">
+        <div class="diff-icon">⏰</div>
+        <div class="diff-title">Atendimento Pontual</div>
+        <div class="diff-sub">Respeito ao seu tempo com horários cumpridos</div>
+      </div>
+      <div class="diff-item reveal delay-2">
+        <div class="diff-icon">🔬</div>
+        <div class="diff-title">Tecnologia Atualizada</div>
+        <div class="diff-sub">Equipamentos modernos para diagnóstico e tratamento precisos</div>
+      </div>
+      <div class="diff-item reveal delay-3">
+        <div class="diff-icon">📋</div>
+        <div class="diff-title">Planejamento Individual</div>
+        <div class="diff-sub">Tratamento desenvolvido especialmente para cada paciente</div>
+      </div>
+      <div class="diff-item reveal delay-1">
+        <div class="diff-icon">✨</div>
+        <div class="diff-title">Excelência Estética</div>
+        <div class="diff-sub">Especialização em odontologia estética de alto nível</div>
+      </div>
+      <div class="diff-item reveal delay-2">
+        <div class="diff-icon">⭐</div>
+        <div class="diff-title">Nota Máxima no Google</div>
+        <div class="diff-sub">5.0 com 51 avaliações positivas verificadas</div>
+      </div>
+      <div class="diff-item reveal delay-3">
+        <div class="diff-icon">🦷</div>
+        <div class="diff-title">Reabilitação Oral</div>
+        <div class="diff-sub">Tratamentos completos para restaurar função e estética</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GALERIA ANTES E DEPOIS -->
+<section id="galeria">
+  <div class="container">
+    <div class="section-header reveal" style="text-align:center;max-width:520px;margin:0 auto 3rem">
+      <span class="label">Transformações</span>
+      <h2 class="section-title">Antes & <em>Depois</em></h2>
+      <div class="gold-line" style="margin:1rem auto"></div>
+      <p class="gallery-note">Resultados reais de pacientes. Cada caso é único e planejado individualmente.</p>
+    </div>
+    <div class="gallery-slider reveal">
+      <div class="gallery-track" id="galleryTrack">
+        <div class="gallery-slide">
+          <div class="gallery-card">
+            <div class="gallery-imgs">
+              <img class="gallery-img" src="https://images.pexels.com/photos/3762453/pexels-photo-3762453.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Antes – Lentes de Contato">
+              <img class="gallery-img" src="https://images.pexels.com/photos/3762467/pexels-photo-3762467.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Depois – Lentes de Contato">
+            </div>
+            <div class="gallery-info">
+              <div class="gallery-badge">
+                <span class="gallery-tag tag-before">Antes</span>
+                <span class="gallery-tag tag-after">Depois</span>
+              </div>
+              <div class="gallery-label">Lentes de Contato Dental</div>
+            </div>
+          </div>
+        </div>
+        <div class="gallery-slide">
+          <div class="gallery-card">
+            <div class="gallery-imgs">
+              <img class="gallery-img" src="https://images.pexels.com/photos/4269693/pexels-photo-4269693.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Antes – Implante">
+              <img class="gallery-img" src="https://images.pexels.com/photos/3755756/pexels-photo-3755756.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Depois – Implante">
+            </div>
+            <div class="gallery-info">
+              <div class="gallery-badge">
+                <span class="gallery-tag tag-before">Antes</span>
+                <span class="gallery-tag tag-after">Depois</span>
+              </div>
+              <div class="gallery-label">Implante Dentário</div>
+            </div>
+          </div>
+        </div>
+        <div class="gallery-slide">
+          <div class="gallery-card">
+            <div class="gallery-imgs">
+              <img class="gallery-img" src="https://images.pexels.com/photos/3779702/pexels-photo-3779702.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Antes – Restauração">
+              <img class="gallery-img" src="https://images.pexels.com/photos/3845625/pexels-photo-3845625.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Depois – Restauração">
+            </div>
+            <div class="gallery-info">
+              <div class="gallery-badge">
+                <span class="gallery-tag tag-before">Antes</span>
+                <span class="gallery-tag tag-after">Depois</span>
+              </div>
+              <div class="gallery-label">Restauração Estética</div>
+            </div>
+          </div>
+        </div>
+        <div class="gallery-slide">
+          <div class="gallery-card">
+            <div class="gallery-imgs">
+              <img class="gallery-img" src="https://images.pexels.com/photos/6627567/pexels-photo-6627567.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Antes – Harmonização">
+              <img class="gallery-img" src="https://images.pexels.com/photos/3762940/pexels-photo-3762940.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Depois – Harmonização">
+            </div>
+            <div class="gallery-info">
+              <div class="gallery-badge">
+                <span class="gallery-tag tag-before">Antes</span>
+                <span class="gallery-tag tag-after">Depois</span>
+              </div>
+              <div class="gallery-label">Harmonização Facial</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="slider-controls">
+      <button class="slider-btn" onclick="slideGallery(-1)">&#8592;</button>
+      <div class="slider-dots" id="sliderDots"></div>
+      <button class="slider-btn" onclick="slideGallery(1)">&#8594;</button>
+    </div>
+  </div>
+</section>
+
+<!-- DEPOIMENTOS -->
+<section id="depoimentos">
+  <div class="container">
+    <div class="section-header reveal" style="text-align:center;max-width:500px;margin:0 auto 3rem">
+      <span class="label">O que dizem os pacientes</span>
+      <h2 class="section-title">Avaliações <em>Reais</em></h2>
+      <div class="gold-line" style="margin:1rem auto"></div>
+    </div>
+    <div class="rating-highlight reveal">
+      <div class="rating-stars">★★★★★</div>
+      <div class="rating-info">
+        <div class="rating-num">5.0</div>
+        <div class="rating-count">51 Avaliações Verificadas no Google</div>
+      </div>
+    </div>
+    <div class="testimonials-grid">
+      <div class="testimonial reveal delay-1">
+        <div class="test-quote">"</div>
+        <p class="test-text">Ótimo! Ambiente calmo, atende no horário e muito atenciosa. Me senti muito bem atendida desde o primeiro contato.</p>
+        <div class="test-author">
+          <div class="test-avatar">MA</div>
+          <div>
+            <div class="test-name">Maria Aparecida</div>
+            <div class="test-stars">★★★★★</div>
+          </div>
+        </div>
+      </div>
+      <div class="testimonial reveal delay-2">
+        <div class="test-quote">"</div>
+        <p class="test-text">Muito atenciosa, paciente e excelente profissional. Explica tudo com clareza e o resultado ficou incrível. Super recomendo!</p>
+        <div class="test-author">
+          <div class="test-avatar">JS</div>
+          <div>
+            <div class="test-name">João Silva</div>
+            <div class="test-stars">★★★★★</div>
+          </div>
+        </div>
+      </div>
+      <div class="testimonial reveal delay-3">
+        <div class="test-quote">"</div>
+        <p class="test-text">Maravilhosa, atenciosa, cuidadosa e pontual. O consultório é muito confortável e a Dra. Priscila é excepcional!</p>
+        <div class="test-author">
+          <div class="test-avatar">CR</div>
+          <div>
+            <div class="test-name">Carla Rodrigues</div>
+            <div class="test-stars">★★★★★</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- COMO FUNCIONA -->
+<section id="como-funciona">
+  <div class="steps-bg"></div>
+  <div class="container">
+    <div class="steps-header section-header reveal" style="text-align:center;max-width:500px;margin:0 auto 4rem">
+      <span class="label">Processo</span>
+      <h2 class="section-title">Como <em style="color:var(--sky)">Funciona</em></h2>
+      <div class="gold-line" style="margin:1rem auto;background:rgba(184,150,62,.4)"></div>
+    </div>
+    <div class="steps-grid">
+      <div class="step reveal delay-1">
+        <div class="step-num">1</div>
+        <div class="step-title">Agende sua Consulta</div>
+        <div class="step-desc">Escolha o melhor dia e horário pelo formulário online ou WhatsApp.</div>
+      </div>
+      <div class="step reveal delay-2">
+        <div class="step-num">2</div>
+        <div class="step-title">Avaliação Completa</div>
+        <div class="step-desc">Entendimento das suas necessidades, objetivos e condição atual.</div>
+      </div>
+      <div class="step reveal delay-3">
+        <div class="step-num">3</div>
+        <div class="step-title">Planejamento Personalizado</div>
+        <div class="step-desc">Tratamento desenvolvido especialmente para você.</div>
+      </div>
+      <div class="step reveal delay-4">
+        <div class="step-num">4</div>
+        <div class="step-title">Transformação do Sorriso</div>
+        <div class="step-desc">Resultados naturais, seguros e duradouros.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- AGENDAMENTO -->
+<section id="agendamento">
+  <div class="container">
+    <div class="section-header reveal" style="text-align:center;max-width:520px;margin:0 auto 4rem">
+      <span class="label">Reserva online</span>
+      <h2 class="section-title">Agende sua <em>Consulta</em></h2>
+      <div class="gold-line" style="margin:1rem auto"></div>
+    </div>
+    <div class="booking-grid">
+      <div class="booking-form-wrap reveal-left">
+        <div class="form-row">
+          <div class="form-group">
+            <label for="nome">Nome Completo</label>
+            <input type="text" id="nome" placeholder="Seu nome completo">
+          </div>
+          <div class="form-group">
+            <label for="tel">Telefone / WhatsApp</label>
+            <input type="tel" id="tel" placeholder="(21) 9 ____-____">
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="email">E-mail</label>
+          <input type="email" id="email" placeholder="seu@email.com">
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="servico">Serviço de Interesse</label>
+            <select id="servico">
+              <option value="">Selecionar serviço</option>
+              <option>Implante Dentário</option>
+              <option>Lentes de Contato Dental</option>
+              <option>Botox Odontológico</option>
+              <option>Restauração Dentária</option>
+              <option>Avaliação Odontológica</option>
+              <option>Outro</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="data">Data Desejada</label>
+            <input type="date" id="data">
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="mensagem">Mensagem (opcional)</label>
+          <textarea id="mensagem" placeholder="Conte um pouco sobre sua necessidade..."></textarea>
+        </div>
+        <button class="btn-book" onclick="enviarAgendamento()">📅 Confirmar via WhatsApp</button>
+      </div>
+      <div class="reveal-right">
+        <h3 style="font-family:var(--font-display);font-size:1.8rem;font-weight:400;margin-bottom:2rem;color:var(--navy)">Horários de<br>Funcionamento</h3>
+        <ul class="hours-list">
+          <li><span>Segunda-feira</span><span>09h – 18h</span></li>
+          <li class="closed"><span>Terça-feira</span><span>Fechado</span></li>
+          <li><span>Quarta-feira</span><span>09h – 18h</span></li>
+          <li class="closed"><span>Quinta-feira</span><span>Fechado</span></li>
+          <li><span>Sexta-feira</span><span>09h – 18h</span></li>
+          <li class="closed"><span>Sábado</span><span>Fechado</span></li>
+          <li class="closed"><span>Domingo</span><span>Fechado</span></li>
+        </ul>
+        <div class="contact-card">
+          <div class="contact-icon">📞</div>
+          <div>
+            <div class="contact-label">Telefone</div>
+            <div class="contact-val">(21) 3128-5551</div>
+          </div>
+        </div>
+        <div class="contact-card">
+          <div class="contact-icon">📍</div>
+          <div>
+            <div class="contact-label">Endereço</div>
+            <div class="contact-val" style="font-size:.85rem;line-height:1.5">R. Nicarágua, 630 – Sala 323<br>Penha – Rio de Janeiro, RJ</div>
+          </div>
+        </div>
+        <div class="contact-card">
+          <div class="contact-icon">💬</div>
+          <div>
+            <div class="contact-label">WhatsApp</div>
+            <a href="https://wa.me/552131285551" style="color:var(--navy);font-weight:500;text-decoration:none;font-size:.95rem">(21) 3128-5551</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- LOCALIZAÇÃO -->
+<section id="localizacao">
+  <div class="container">
+    <div class="location-grid">
+      <div class="reveal-left">
+        <div class="section-header">
+          <span class="label">Onde estamos</span>
+          <h2 class="section-title">Nos Encontre<br>na <em>Penha</em></h2>
+          <div class="gold-line"></div>
+        </div>
+        <div style="margin-top:2rem">
+          <div class="address-item">
+            <div class="address-icon">📍</div>
+            <div class="address-text">
+              <strong>Endereço</strong>
+              <span>R. Nicarágua, 630 – Sala 323<br>Penha – Rio de Janeiro – RJ<br>CEP: 21020-050</span>
+            </div>
+          </div>
+          <div class="address-item">
+            <div class="address-icon">🚗</div>
+            <div class="address-text">
+              <strong>Estacionamento</strong>
+              <span>Estacionamento disponível no Faces Office Mall com preço acessível</span>
+            </div>
+          </div>
+          <div class="address-item">
+            <div class="address-icon">🚇</div>
+            <div class="address-text">
+              <strong>Transporte Público</strong>
+              <span>Fácil acesso por ônibus e metrô. Próximo à Estação Penha</span>
+            </div>
+          </div>
+          <div class="address-item">
+            <div class="address-icon">📞</div>
+            <div class="address-text">
+              <strong>Telefone</strong>
+              <span>(21) 3128-5551</span>
+            </div>
+          </div>
+        </div>
+        <a href="https://maps.google.com/?q=R.+Nicarágua,+630+Penha+Rio+de+Janeiro" target="_blank" class="btn-primary" style="margin-top:1.5rem;display:inline-flex">🗺 Ver no Google Maps</a>
+      </div>
+      <div class="reveal-right">
+        <iframe
+          class="map-frame"
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3675.234!2d-43.2941!3d-22.8537!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x997be2a80eaaab%3A0x7f18f2e3e6b8b4d0!2sR.+Nicar%C3%A1gua%2C+630+-+Penha%2C+Rio+de+Janeiro+-+RJ%2C+21020-050!5e0!3m2!1spt-BR!2sbr!4v1716400000000"
+          allowfullscreen=""
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          title="Localização Dra. Priscila Barroso">
+        </iframe>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq">
+  <div class="container">
+    <div class="section-header reveal" style="text-align:center;max-width:500px;margin:0 auto 3rem">
+      <span class="label">Dúvidas frequentes</span>
+      <h2 class="section-title">Perguntas <em>Frequentes</em></h2>
+      <div class="gold-line" style="margin:1rem auto"></div>
+    </div>
+    <div class="faq-grid">
+      <div class="faq-item" onclick="toggleFaq(this)">
+        <div class="faq-q"><span>Implante dentário dói?</span><div class="faq-icon">+</div></div>
+        <div class="faq-a"><div class="faq-a-inner">O procedimento é realizado com anestesia local e técnicas modernas para garantir conforto durante todo o tratamento. A recuperação é tranquila e acompanhada pela Dra. Priscila.</div></div>
+      </div>
+      <div class="faq-item" onclick="toggleFaq(this)">
+        <div class="faq-q"><span>Quanto tempo dura uma lente de contato dental?</span><div class="faq-icon">+</div></div>
+        <div class="faq-a"><div class="faq-a-inner">Com os cuidados adequados e higiene bucal correta, as lentes de contato dental podem durar muitos anos, mantendo estética e funcionalidade.</div></div>
+      </div>
+      <div class="faq-item" onclick="toggleFaq(this)">
+        <div class="faq-q"><span>Botox é apenas estético?</span><div class="faq-icon">+</div></div>
+        <div class="faq-a"><div class="faq-a-inner">Não. O botox odontológico também é utilizado para finalidades funcionais e terapêuticas, como tratamento de bruxismo, dores musculares e disfunções da articulação temporomandibular.</div></div>
+      </div>
+      <div class="faq-item" onclick="toggleFaq(this)">
+        <div class="faq-q"><span>Posso parcelar meu tratamento?</span><div class="faq-icon">+</div></div>
+        <div class="faq-a"><div class="faq-a-inner">Sim! Trabalhamos com diversas formas de pagamento e condições especiais de parcelamento. Consulte as opções disponíveis durante sua avaliação.</div></div>
+      </div>
+      <div class="faq-item" onclick="toggleFaq(this)">
+        <div class="faq-q"><span>Quanto tempo leva uma consulta?</span><div class="faq-icon">+</div></div>
+        <div class="faq-a"><div class="faq-a-inner">O tempo varia conforme o procedimento. A avaliação inicial costuma durar cerca de 30 a 45 minutos. A Dra. Priscila preza pelo atendimento pontual e sem pressa.</div></div>
+      </div>
+      <div class="faq-item" onclick="toggleFaq(this)">
+        <div class="faq-q"><span>Como agendar uma consulta?</span><div class="faq-icon">+</div></div>
+        <div class="faq-a"><div class="faq-a-inner">Você pode agendar pelo formulário neste site, pelo WhatsApp ou pelo telefone (21) 3128-5551. Atendemos segunda, quarta e sexta das 09h às 18h.</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand">Dra. Priscila Barroso</div>
+        <p class="footer-tagline">Odontologia Estética e Reabilitação Oral. Transformando sorrisos com excelência e cuidado humanizado na Penha, Rio de Janeiro.</p>
+        <div class="social-links">
+          <a href="#" class="social-link" aria-label="Instagram">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+          </a>
+          <a href="#" class="social-link" aria-label="WhatsApp">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+          </a>
+        </div>
+      </div>
+      <div>
+        <div class="footer-title">Serviços</div>
+        <ul class="footer-links">
+          <li><a href="#servicos">Implantes Dentários</a></li>
+          <li><a href="#servicos">Lentes de Contato Dental</a></li>
+          <li><a href="#servicos">Botox Odontológico</a></li>
+          <li><a href="#servicos">Restaurações</a></li>
+          <li><a href="#servicos">Avaliação Odontológica</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="footer-title">Informações</div>
+        <ul class="footer-links">
+          <li><a href="#sobre">Sobre a Dra. Priscila</a></li>
+          <li><a href="#depoimentos">Avaliações</a></li>
+          <li><a href="#localizacao">Localização</a></li>
+          <li><a href="#faq">FAQ</a></li>
+          <li><a href="#agendamento">Agendamento</a></li>
+        </ul>
+        <div style="margin-top:1.5rem">
+          <div class="footer-title">Contato</div>
+          <a href="tel:+552131285551" style="color:rgba(200,222,255,.5);text-decoration:none;font-size:.88rem">(21) 3128-5551</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="footer-copy">© 2026 Dra. Priscila Barroso. Todos os direitos reservados.</div>
+      <div class="footer-sub">Odontologia · Estética · Saúde · Bem-estar</div>
+    </div>
+  </div>
+</footer>
+
+<!-- WHATSAPP FLOAT -->
+<a href="https://wa.me/552131285551" class="wa-float" target="_blank" aria-label="Falar no WhatsApp">
+  <div class="wa-pulse"></div>
+  <svg width="26" height="26" viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+</a>
+
+<script>
+// ─── NAV SCROLL
+window.addEventListener('scroll',()=>{
+  document.getElementById('navbar').classList.toggle('scrolled',window.scrollY>60)
+});
+
+// ─── MOBILE MENU
+function toggleMenu(){
+  document.getElementById('mobileMenu').classList.toggle('open')
+}
+
+// ─── REVEAL ON SCROLL
+const observer=new IntersectionObserver((entries)=>{
+  entries.forEach(e=>{if(e.isIntersecting)e.target.classList.add('visible')})
+},{threshold:.1});
+document.querySelectorAll('.reveal,.reveal-left,.reveal-right').forEach(el=>observer.observe(el));
+
+// ─── GALLERY SLIDER
+let currentSlide=0;
+const slides=document.querySelectorAll('.gallery-slide');
+const track=document.getElementById('galleryTrack');
+const dotsContainer=document.getElementById('sliderDots');
+const visibleCount=()=>window.innerWidth<=600?1:window.innerWidth<=960?2:3;
+const maxSlide=()=>Math.max(0,slides.length-visibleCount());
+
+function buildDots(){
+  dotsContainer.innerHTML='';
+  const total=maxSlide()+1;
+  for(let i=0;i<total;i++){
+    const d=document.createElement('div');
+    d.className='slider-dot'+(i===currentSlide?' active':'');
+    d.onclick=()=>{currentSlide=i;updateSlider()};
+    dotsContainer.appendChild(d);
+  }
+}
+function updateSlider(){
+  const pct=100/visibleCount();
+  track.style.transform=`translateX(-${currentSlide*pct/slides.length*slides.length/visibleCount()*pct/pct}%)`;
+  track.style.transform=`translateX(-${currentSlide*(100/visibleCount())}%)`;
+  document.querySelectorAll('.slider-dot').forEach((d,i)=>d.classList.toggle('active',i===currentSlide));
+}
+function slideGallery(dir){
+  currentSlide=Math.max(0,Math.min(maxSlide(),currentSlide+dir));
+  updateSlider();
+}
+buildDots();
+window.addEventListener('resize',()=>{currentSlide=Math.min(currentSlide,maxSlide());buildDots();updateSlider()});
+
+// ─── FAQ
+function toggleFaq(el){
+  const isOpen=el.classList.contains('open');
+  document.querySelectorAll('.faq-item').forEach(f=>{
+    f.classList.remove('open');
+    f.querySelector('.faq-a').style.maxHeight='0';
+  });
+  if(!isOpen){
+    el.classList.add('open');
+    el.querySelector('.faq-a').style.maxHeight=el.querySelector('.faq-a-inner').scrollHeight+'px';
+  }
+}
+
+// ─── BOOKING → WHATSAPP
+function enviarAgendamento(){
+  const nome=document.getElementById('nome').value.trim();
+  const tel=document.getElementById('tel').value.trim();
+  const email=document.getElementById('email').value.trim();
+  const servico=document.getElementById('servico').value;
+  const data=document.getElementById('data').value;
+  const mensagem=document.getElementById('mensagem').value.trim();
+  if(!nome||!tel||!servico){
+    alert('Por favor, preencha nome, telefone e serviço.');
+    return;
+  }
+  const dataFmt=data?new Date(data+'T12:00:00').toLocaleDateString('pt-BR'):'Não informada';
+  const msg=`Olá Dra. Priscila! Gostaria de agendar uma consulta.%0A%0A*Nome:* ${nome}%0A*WhatsApp:* ${tel}%0A*E-mail:* ${email||'Não informado'}%0A*Serviço:* ${servico}%0A*Data Desejada:* ${dataFmt}%0A${mensagem?`*Mensagem:* ${mensagem}%0A`:''}%0AAguardo confirmação!`;
+  window.open(`https://wa.me/552131285551?text=${msg}`,'_blank');
+}
+
+// ─── DATE MIN
+const dateInput=document.getElementById('data');
+if(dateInput){
+  const t=new Date();
+  dateInput.min=`${t.getFullYear()}-${String(t.getMonth()+1).padStart(2,'0')}-${String(t.getDate()).padStart(2,'0')}`;
+}
+</script>
+</body>
+</html>
